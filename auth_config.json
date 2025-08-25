@@ -1,0 +1,14 @@
+{
+  "gesture_sequence": [
+    "palm",
+    "peace",
+    "thumbs_up"
+  ],
+  "max_total_time_sec": 20,
+  "per_step_timeout_sec": 8,
+  "prediction_smoothing": 6,
+  "min_confidence": 0.6,
+  "cooldown_sec": 2.0,
+  "camera_index": 0,
+  "target_app_command": ""
+}
