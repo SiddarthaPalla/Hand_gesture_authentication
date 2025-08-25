@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hand Gesture Authentication (OpenCV + MediaPipe + scikit-learn)
 
 A lightweight gesture authentication demo that uses **MediaPipe Hands** to extract 3D hand landmarks and a **RandomForest** classifier to recognize three gestures: `palm`, `peace`, `thumbs_up`. Unlocks when you perform the sequence **palm → peace → thumbs_up** within 6 seconds, holding each for ~0.4s.
@@ -126,3 +127,6 @@ On success, it prints **Authenticated!** and can optionally launch an app (e.g.,
 - This does **not** log you in to any third-party service. It simply unlocks/launches a local app after the gesture sequence is recognized.
 - Ensure your model's labels include: `palm`, `peace`, `thumbs_up`. If your labels differ, edit `auth_config.json` accordingly.
 
+=======
+# Hand_gesture_authentication
+>>>>>>> 76f44f2f465291fc851dd049a874e776e905d79f
